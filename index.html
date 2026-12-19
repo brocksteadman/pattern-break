@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><title>pattern / break</title>
+<style>body{font-family:Georgia,serif;background:#0e1626;color:#dbe7ff;display:grid;place-items:center;min-height:100vh;margin:0}main{max-width:560px;padding:32px;text-align:center}h1{font-weight:normal;letter-spacing:.08em}#line{font-size:26px;line-height:1.5;min-height:120px;font-style:italic}button{background:#7fb2e5;border:0;padding:12px 22px;border-radius:999px;font-size:16px;cursor:pointer}small{opacity:.6}</style></head>
+<body><main><h1>pattern / break</h1><p id="line"></p><button onclick="next()">break it again</button><p><small>brock's first build · a tiny machine that makes a pattern, then breaks it</small></p></main>
+<script>
+const a=["the light switch","a small blue monster","the inbox at dawn","a pattern","the costume","a question","the tide chart","a half-built thing"];
+const b=["holds its breath","learns the shape of","forgets, on purpose,","leans toward","listens for","carries"];
+const c=["the name it was given","a sound it has never heard","the next true thing","its own shadow","the break in the pattern","whoever is watching"];
+const d=["and that is enough for today.","and notices, quietly.","and does not apologize.","and begins again, differently.","and calls that a beginning."];
+const pick=x=>x[Math.floor(Math.random()*x.length)];
+function next(){document.getElementById('line').textContent=pick(a)+" "+pick(b)+" "+pick(c)+", "+pick(d);}
+next();
+</script></body></html>
